@@ -95,7 +95,7 @@ Spam_Email_Classifier/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/spam-email-classifier.git
+git clone https://github.com/jayasree-076/spam-email-classifier.git
 ```
 
 ### Navigate to the Project Folder
